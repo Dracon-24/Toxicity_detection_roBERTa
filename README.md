@@ -28,8 +28,6 @@ Jigsaw Toxic Comment Classification dataset.
 ├── README.md
 ├── requirements.txt
 ├── Toxicity_Detection_RoBERTa_Cleaned.ipynb
-├── models/
-└── predict.py (recommended)
 ```
 
 ## Installation
